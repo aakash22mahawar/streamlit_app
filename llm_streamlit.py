@@ -3,6 +3,7 @@ import streamlit as st
 from snowflake.snowpark import Session
 import requests
 
+
 st.title("❄️ Snowflake + Grok NLP → SQL Query App (Schema-Aware Version)")
 
 # --------------------------------------------
